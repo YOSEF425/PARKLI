@@ -1,7 +1,10 @@
 import express from 'express'
 import dotenv from 'dotenv'
+import connect from './DATABASE';
 
 dotenv.config();
+
+connect();
 
 const PORT = process.env.PORT || 3000
 
